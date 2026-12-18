@@ -17,7 +17,7 @@ class Settings(BaseSettings):
 
     # LLM settings
     groq_api_key: str = ""
-    groq_model: str = "llama-3.3-70b-versatile"
+    groq_model: str = "openai/gpt-oss-20b"
     llm_timeout_seconds: int = 30
     llm_max_retries: int = 3
 

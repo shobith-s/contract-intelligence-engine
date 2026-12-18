@@ -42,6 +42,23 @@ class ParsedDocument(BaseModel):
     empty_pages: list[int] = Field(default_factory=list)
 
 
+class TextChunk(BaseModel):
+    """A retrievable text segment linked to a specific page and section."""
+
+    chunk_id: str
+    contract_id: str
+    page_number: int = Field(..., ge=1)
+    section_title: str | None = None
+    text: str = Field(..., min_length=1)
+
+
+class RetrievedChunk(BaseModel):
+    """A retrieved chunk with its similarity/relevance score."""
+
+    chunk: TextChunk
+    score: float
+
+
 class EvalQuestion(BaseModel):
     """A single labelled evaluation question for offline benchmarking."""
 
