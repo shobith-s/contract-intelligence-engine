@@ -23,6 +23,25 @@ class QueryResponse(BaseModel):
     latency_ms: float | None = Field(default=None, ge=0.0)
 
 
+class ParsedPage(BaseModel):
+    """Extracted text and structural metadata for a single PDF page."""
+
+    page_number: int = Field(..., ge=1)
+    text: str
+    char_count: int = Field(..., ge=0)
+    section_headings: list[str] = Field(default_factory=list)
+
+
+class ParsedDocument(BaseModel):
+    """Full parsed representation of a single contract PDF."""
+
+    contract_id: str
+    source_path: str
+    page_count: int = Field(..., ge=1)
+    pages: list[ParsedPage]
+    empty_pages: list[int] = Field(default_factory=list)
+
+
 class EvalQuestion(BaseModel):
     """A single labelled evaluation question for offline benchmarking."""
 
