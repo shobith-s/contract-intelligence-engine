@@ -6,7 +6,7 @@ from contract_engine.schemas import Citation, EvalQuestion, QueryResponse
 
 def test_settings_defaults() -> None:
     settings = get_settings()
-    assert settings.groq_model == "llama-3.3-70b-versatile"
+    assert settings.groq_model == "openai/gpt-oss-20b"
     assert settings.llm_max_retries == 3
 
 
