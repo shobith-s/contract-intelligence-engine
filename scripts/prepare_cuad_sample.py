@@ -66,7 +66,7 @@ def download_cuad_zip(dest: Path) -> None:
 def match_category(cuad_question: str) -> tuple[str, str] | None:
     """Return (category_key, clean_question) if CUAD question matches our core list."""
     for needle, key, clean_q in CATEGORY_MAP:
-        if f'"{needle}"' in cuad_question or needle.lower() in cuad_question.lower():
+        if f'related to "{needle}"' in cuad_question:
             return key, clean_q
     return None
 
