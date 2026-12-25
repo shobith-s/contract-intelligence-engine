@@ -4,7 +4,7 @@ Living summary of what the **Contract Intelligence Engine** can do today, what h
 
 ---
 
-## Current Stage: Piece 4 Complete (Hybrid Retrieval & Cross-Reference Expansion)
+## Current Stage: Piece 5 Complete (Grounding & Refusal Gate)
 
 ### What the System Can Do Right Now
 - **Configuration & Contracts:** Loads typed settings from `.env` (`config.py`) and enforces strict Pydantic data models (`ParsedPage`, `ParsedDocument`, `TextChunk`, `RetrievedChunk`, `Citation`, `QueryResponse`, `EvalQuestion`).
@@ -14,30 +14,29 @@ Living summary of what the **Contract Intelligence Engine** can do today, what h
   - Expands plain-English queries with commercial contract terminology (`query_expander.py`).
   - Fuses BM25 + pure-Python char n-gram TF-IDF cosine similarity via Reciprocal Rank Fusion (RRF) with a Page-1 preamble boost (`hybrid_retriever.py`).
   - Scans top-k chunks for explicit section/article references and pulls referenced sections into context (`cross_ref.py`).
-- **Grounded Q&A (R2, R3):** Calls Groq (`openai/gpt-oss-20b`) with retry/backoff and maps returned `chunk_id`s back to verified page numbers.
+- **Grounded Q&A & Refusal Gate (R2, R3, R4):**
+  - Verifies every cited `clause_text` against its retrieved chunk (`grounding.py`).
+  - Enforces `"Not found in the provided contract."` when evidence is missing, unverified, or phrased as absence.
+  - Includes transient transport-error + `429`/`5xx` exponential backoff in `GroqClient`.
 
-### Experiment Progression (`dev` split, 28 questions)
-| Experiment | Recall@5 | False Refusal | Unanswerable Refusal | P95 Latency |
-| :--- | :--- | :--- | :--- | :--- |
-| `baseline-bm25` | 55.0% | 50.0% | 75.0% | 1.49 s |
-| `bm25-expanded` (retrieval only) | 90.0% | — | — | — |
-| `hybrid` (retrieval only) | 95.0% | — | — | — |
-| `hybrid-crossref` (end-to-end) | **100.0%** | **0.0%** | 37.5% | **1.78 s** |
-| **PRD Target** | **≥ 85%** | **≤ 10%** | **≥ 80%** | **< 10 s** |
+### Benchmark Results
+| Split | Mode | Recall@5 | False Refusal | Unanswerable Refusal | Citation Presence |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `dev` (28 Qs) | End-to-end (`hybrid-crossref` + grounding gate) | **95.0%** | **5.0%** | **100.0%** | **100.0%** |
+| `test` (28 Qs, unseen) | Retrieval-only (`hybrid-crossref`) | **85.0%** | — | — | — |
+| **PRD Target** | | **≥ 85%** | **≤ 10%** | **≥ 80%** | **≥ 90% (hand-checked)** |
 
 ### Verified Checks
 - `ruff check .` — passing
-- `pytest` — 14 tests passing (`tests/test_schemas.py`, `tests/test_pdf_parser.py`, `tests/test_retrieval.py`, `tests/test_qa_pipeline.py`)
-- `eval/experiments.jsonl` — all 5 runs logged with git SHA, config, and metrics
+- `pytest` — 18 tests passing (`tests/test_schemas.py`, `tests/test_pdf_parser.py`, `tests/test_retrieval.py`, `tests/test_qa_pipeline.py`, `tests/test_grounding.py`)
+- `eval/experiments.jsonl` — all runs logged with git SHA, config, and metrics
 
 ---
 
-## Next Stage: Piece 5 — Grounding & Refusal Gate (`R4`)
+## Next Stage: Piece 6 — API, Simple Web UI, Provider Failover, Tests & Docker
 
 ### Goal
-Push `unanswerable_refusal_rate` from `37.5%` to `≥ 80%` (without hurting `0.0%` false refusal or `100.0%` Recall@5) by adding:
-1. Retrieval confidence / evidence sufficiency checks.
-2. Post-generation citation verification (verifying that cited `clause_text` actually exists verbatim/fuzzy-matched in the retrieved chunk and supports the claim).
+Wrap the engine in a FastAPI service + simple web UI (`R6`), add an `LLMClient` protocol with Groq → Gemini (`gemini-3.5-flash-lite`) failover for rate-limit resilience, expand automated tests, and package everything in a `Dockerfile`.
 
 ---
 
@@ -46,5 +45,5 @@ Push `unanswerable_refusal_rate` from `37.5%` to `≥ 80%` (without hurting `0.0
 - [x] **Piece 2:** Pure-Python PDF parser (`pypdf`) + parsed output inspection
 - [x] **Piece 3:** Baseline RAG pipeline (chunking, BM25 baseline retriever, Groq client) + baseline eval
 - [x] **Piece 4:** Retrieval & cross-reference experiments (hybrid RRF + R5 cross-ref expansion)
-- [ ] **Piece 5:** Grounding & refusal gate (`"not found"` for R4)
-- [ ] **Piece 6:** FastAPI service, simple web UI (R6), full test suite, and Docker
+- [x] **Piece 5:** Grounding & refusal gate (`"not found"` for R4)
+- [ ] **Piece 6:** FastAPI service, simple web UI (R6), provider failover, tests, and Docker

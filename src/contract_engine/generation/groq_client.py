@@ -71,7 +71,15 @@ class GroqClient:
         with httpx.Client(timeout=self.timeout_seconds, transport=self._transport) as client:
             for attempt in range(self.max_retries + 1):
                 t0 = time.perf_counter()
-                resp = client.post(GROQ_CHAT_URL, json=payload, headers=headers)
+                try:
+                    resp = client.post(GROQ_CHAT_URL, json=payload, headers=headers)
+                except (httpx.TransportError, httpx.TimeoutException) as exc:
+                    last_error = f"{type(exc).__name__}: {exc}"
+                    if attempt < self.max_retries:
+                        time.sleep(min(2.0**attempt, 16.0))
+                        continue
+                    raise GroqAPIError(f"Groq network error: {last_error}") from exc
+
                 elapsed_ms = (time.perf_counter() - t0) * 1000.0
 
                 if resp.status_code == 200:

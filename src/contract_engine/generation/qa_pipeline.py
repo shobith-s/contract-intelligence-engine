@@ -1,4 +1,4 @@
-"""Baseline single-contract Q&A pipeline combining retrieval and grounded generation."""
+"""Single-contract Q&A pipeline combining retrieval and grounded generation."""
 
 from __future__ import annotations
 
@@ -6,17 +6,21 @@ import json
 import re
 
 from contract_engine.generation.groq_client import GroqClient
+from contract_engine.generation.grounding import apply_grounding_gate
 from contract_engine.retrieval.base import Retriever
-from contract_engine.schemas import Citation, QueryResponse, RetrievedChunk
+from contract_engine.schemas import QueryResponse, RetrievedChunk
 
 _SYSTEM_PROMPT = """You are a careful contract analysis assistant.
 Answer the user's question using ONLY the provided contract excerpts.
 Rules:
-1. If the excerpts do not contain enough evidence to answer, set "is_not_found" to true,
+1. If the excerpts do not explicitly contain the requested clause, date, obligation, or
+   exception — even if a related topic is mentioned — you MUST set "is_not_found" to true,
    set "answer" to "Not found in the provided contract.", and set "citations" to [].
-2. Otherwise, give a concise, direct answer and cite the exact supporting clause text
+2. Do NOT answer "there is no X" or "the agreement does not mention X" with is_not_found=false.
+   Absence of a requested provision means is_not_found=true.
+3. Otherwise, give a concise, direct answer and cite the exact supporting clause text
    copied verbatim from the excerpts, referencing each excerpt's "chunk_id".
-3. Always respond with valid JSON matching this schema:
+4. Always respond with valid JSON matching this schema:
 {
   "answer": "string",
   "is_not_found": false,
@@ -88,27 +92,16 @@ def answer_question(
             token_usage,
         )
 
-    is_not_found = bool(payload.get("is_not_found", False))
+    raw_not_found = bool(payload.get("is_not_found", False))
+    raw_answer = str(payload.get("answer", ""))
     raw_citations = payload.get("citations") or []
-    citations: list[Citation] = []
-    for item in raw_citations:
-        if not isinstance(item, dict):
-            continue
-        cid = str(item.get("chunk_id", ""))
-        quote = str(item.get("clause_text", "")).strip()
-        chunk = chunk_map.get(cid)
-        if chunk is not None and quote:
-            citations.append(
-                Citation(
-                    clause_text=quote,
-                    page_number=chunk.page_number,
-                    section_title=chunk.section_title,
-                )
-            )
 
-    answer = str(payload.get("answer", "")).strip() or "Not found in the provided contract."
-    if is_not_found:
-        citations = []
+    answer, is_not_found, citations = apply_grounding_gate(
+        answer=raw_answer,
+        is_not_found=raw_not_found,
+        raw_citations=raw_citations,
+        chunk_map=chunk_map,
+    )
 
     return (
         QueryResponse(

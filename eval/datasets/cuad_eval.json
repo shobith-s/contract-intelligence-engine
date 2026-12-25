@@ -1,131 +1,130 @@
 [
   {
     "id": "cuad-001",
-    "contract_id": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT",
+    "contract_id": "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement",
     "split": "dev",
     "question": "Who are the parties to this agreement?",
     "is_answerable": true,
-    "expected_answer": "Aura",
+    "expected_answer": "2THEMART.COM, INC.",
     "gold_clauses": [
-      "Aura",
-      "ZANOTTI EAST INC.",
-      "Zanotti",
-      "AURA  SYSTEMS INC.",
-      "(collectively the \"Parties\")"
+      "2THEMART.COM, INC.",
+      "I-ESCROW, INC.",
+      "i-Escrow",
+      "2TheMart"
     ],
     "category": "parties"
   },
   {
     "id": "cuad-002",
-    "contract_id": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT",
+    "contract_id": "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement",
     "split": "dev",
     "question": "When does the agreement take effect?",
     "is_answerable": true,
-    "expected_answer": "March 18, 2010",
+    "expected_answer": "June 21, 1999",
     "gold_clauses": [
-      "March 18, 2010"
+      "June 21, 1999"
     ],
     "category": "effective_date"
   },
   {
     "id": "cuad-003",
-    "contract_id": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT",
+    "contract_id": "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement",
     "split": "dev",
     "question": "When does the agreement expire?",
     "is_answerable": true,
-    "expected_answer": "This Agreement shall be for a period of five (5) years commencing upon the Effective Date hereof unless sooner terminated in  accordance with this Agreement (the \"Initial Term\").",
+    "expected_answer": "The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein.",
     "gold_clauses": [
-      "This Agreement shall be for a period of five (5) years commencing upon the Effective Date hereof unless sooner terminated in  accordance with this Agreement (the \"Initial Term\")."
+      "The term of this Agreement shall continue for one (1) year following the Launch Date, unless earlier terminated as provided herein."
     ],
     "category": "expiration_date"
   },
   {
     "id": "cuad-004",
-    "contract_id": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT",
+    "contract_id": "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement",
     "split": "dev",
     "question": "Does the agreement renew automatically, and on what terms?",
     "is_answerable": true,
-    "expected_answer": "Unless terminated prior to the natural expiration of the Initial Term, upon the expiry of the  Initial Term this Agreement shall automatically renew for successive terms of the same duration, unless either party gives written notice to the  other of such party's desire not to renew not less than ninety (90) days prior to the date of the expiration of the Initial Term or any\n\n\n\n\n\n\n\n\n\n  successive term thereafter.",
+    "expected_answer": "A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty (30) days before the expiration of the term then in effect.",
     "gold_clauses": [
-      "Unless terminated prior to the natural expiration of the Initial Term, upon the expiry of the  Initial Term this Agreement shall automatically renew for successive terms of the same duration, unless either party gives written notice to the  other of such party's desire not to renew not less than ninety (90) days prior to the date of the expiration of the Initial Term or any\n\n\n\n\n\n\n\n\n\n  successive term thereafter."
+      "A party wishing to renew this Agreement shall give the other party notice thereof no less than thirty (30) days before the expiration of the term then in effect.",
+      "In the event that either party does not give such notice, the term of this Agreement shall be automatically renewed for another one (1) year."
     ],
     "category": "auto_renewal"
   },
   {
     "id": "cuad-005",
-    "contract_id": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT",
+    "contract_id": "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement",
     "split": "dev",
     "question": "Which law governs the agreement?",
     "is_answerable": true,
-    "expected_answer": "This Agreement is deemed made and entered into in the State of California and shall be construed, enforced and performed in  accordance with the laws of the State of California, without reference, to choice of law.",
+    "expected_answer": "This Agreement will be governed and construed in accordance with the laws of the State of California without giving effect to conflict of laws principles.",
     "gold_clauses": [
-      "This Agreement is deemed made and entered into in the State of California and shall be construed, enforced and performed in  accordance with the laws of the State of California, without reference, to choice of law."
+      "This Agreement will be governed and construed in accordance with the laws of the State of California without giving effect to conflict of laws principles."
     ],
     "category": "governing_law"
   },
   {
     "id": "cuad-006",
-    "contract_id": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT",
+    "contract_id": "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement",
     "split": "dev",
-    "question": "Who are the parties to this agreement?",
+    "question": "Is there an exclusivity obligation in this agreement?",
     "is_answerable": false,
     "expected_answer": null,
     "gold_clauses": [],
-    "category": "parties"
+    "category": "exclusivity"
   },
   {
     "id": "cuad-007",
-    "contract_id": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT",
+    "contract_id": "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement",
     "split": "dev",
-    "question": "What are the exceptions to the liability cap?",
+    "question": "How can a party terminate the agreement for convenience?",
     "is_answerable": false,
     "expected_answer": null,
     "gold_clauses": [],
-    "category": "liability_exceptions"
+    "category": "termination"
   },
   {
     "id": "cuad-008",
-    "contract_id": "AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement",
+    "contract_id": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT",
     "split": "dev",
     "question": "Who are the parties to this agreement?",
     "is_answerable": true,
-    "expected_answer": "Aimmune",
+    "expected_answer": "Detto",
     "gold_clauses": [
-      "Aimmune",
-      "Xencor and Aimmune are sometimes referred to herein individually as a \"Party\" and collectively as the \"Parties\".",
-      "Xencor, Inc.",
-      "Xencor",
-      "Aimmune Therapeutics, Inc."
+      "Detto",
+      "PivX Corporation",
+      "PivX",
+      "Detto Technologies"
     ],
     "category": "parties"
   },
   {
     "id": "cuad-009",
-    "contract_id": "AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement",
+    "contract_id": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT",
     "split": "dev",
     "question": "When does the agreement take effect?",
     "is_answerable": true,
-    "expected_answer": "February 4, 2020",
+    "expected_answer": "this ___ day of _________, 2004",
     "gold_clauses": [
-      "February 4, 2020"
+      "this ___ day of _________, 2004"
     ],
     "category": "effective_date"
   },
   {
     "id": "cuad-010",
-    "contract_id": "AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement",
+    "contract_id": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT",
     "split": "dev",
     "question": "When does the agreement expire?",
     "is_answerable": true,
-    "expected_answer": "This Agreement shall become effective on the Effective Date and, unless earlier terminated pursuant to this ARTICLE 13, shall remain in effect on a Product-by-Product and country-by-country basis until the expiration of the Royalty Term applicable to such Product and country (the \"Term\").",
+    "expected_answer": "The term of this Agreement shall commence on the Effective Date and continue for six (6) months.",
     "gold_clauses": [
-      "This Agreement shall become effective on the Effective Date and, unless earlier terminated pursuant to this ARTICLE 13, shall remain in effect on a Product-by-Product and country-by-country basis until the expiration of the Royalty Term applicable to such Product and country (the \"Term\")."
+      "The term of this Agreement shall commence on the Effective Date and continue for six (6) months."
     ],
     "category": "expiration_date"
   },
   {
     "id": "cuad-011",
-    "contract_id": "AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement",
+    "contract_id": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT",
     "split": "dev",
     "question": "Does the agreement renew automatically, and on what terms?",
     "is_answerable": false,
@@ -135,33 +134,19 @@
   },
   {
     "id": "cuad-012",
-    "contract_id": "AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement",
+    "contract_id": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT",
     "split": "dev",
     "question": "Which law governs the agreement?",
     "is_answerable": true,
-    "expected_answer": "This Agreement shall be governed by and construed in accordance with the internal laws of the State of California applicable to agreements made and to be performed entirely within such state, without regard to the conflicts of law principles of such state; provided that any matters relating to the construction or effect of any Patent will be governed by the patent laws of the relevant jurisdiction in which such Patent is granted.",
+    "expected_answer": "This Agreement shall be governed by and construed under the laws of the State of California, excluding conflict of laws provisions and excluding the 1980 United Nations Convention on Contracts for the International Sale of Goods.",
     "gold_clauses": [
-      "This Agreement shall be governed by and construed in accordance with the internal laws of the State of California applicable to agreements made and to be performed entirely within such state, without regard to the conflicts of law principles of such state; provided that any matters relating to the construction or effect of any Patent will be governed by the patent laws of the relevant jurisdiction in which such Patent is granted."
+      "This Agreement shall be governed by and construed under the laws of the State of California, excluding conflict of laws provisions and excluding the 1980 United Nations Convention on Contracts for the International Sale of Goods."
     ],
     "category": "governing_law"
   },
   {
     "id": "cuad-013",
-    "contract_id": "AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement",
-    "split": "dev",
-    "question": "Is there a non-compete obligation in this agreement?",
-    "is_answerable": true,
-    "expected_answer": "Aimmune covenants that it will not research or develop (including Develop) the Antibody itself, including not developing any modification, variant, fragment, progeny or derivatives of such Antibody, in each case, in a way that would produce a molecule that is neither the Antibody nor a molecule that falls within the definition of a Product.",
-    "gold_clauses": [
-      "Aimmune covenants that it will not research or develop (including Develop) the Antibody itself, including not developing any modification, variant, fragment, progeny or derivatives of such Antibody, in each case, in a way that would produce a molecule that is neither the Antibody nor a molecule that falls within the definition of a Product.",
-      "Aimmune hereby covenants and agrees that it shall not (and shall cause the other Aimmune Agreement Entities not to), either directly or indirectly, 14\n\nSource: AIMMUNE THERAPEUTICS, INC., 8-K, 2/5/2020\n\n\n\n\n\nDevelop, Manufacture, or Commercialize the Product for use outside the Licensed Field.",
-      ". Furthermore, Xencor hereby covenants and agrees that it shall not (and shall cause its Affiliates not to), either directly or through granting a license or other right to, or otherwise facilitating, a Third Party to (a) Develop, Manufacture or Commercialize the Antibody or the Product during the Term, (b) commence any [***] of any [***] that is not the Antibody or a Product and that [***] for use in the Licensed Field, prior to the [***] ([***]t h) anniversary of the Effective Date, or (c) Develop, Manufacture or Commercialize any [***] that is not the Antibody or a Product and that [***] for use in the Aimmune Field during the Term."
-    ],
-    "category": "non_compete"
-  },
-  {
-    "id": "cuad-014",
-    "contract_id": "AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement",
+    "contract_id": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT",
     "split": "dev",
     "question": "Is there a non-compete obligation in this agreement?",
     "is_answerable": false,
@@ -170,158 +155,167 @@
     "category": "non_compete"
   },
   {
+    "id": "cuad-014",
+    "contract_id": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT",
+    "split": "dev",
+    "question": "Is there an exclusivity obligation in this agreement?",
+    "is_answerable": true,
+    "expected_answer": "Subject to the terms and conditions of this Agreement, PivX hereby grants to Detto a non-transferable, exclusive license to distribute PivX's Qwik-Fix Pro and any documentation supporting Qwik-Fix Pro provided from time to time by PivX (the \"Documentation\") within North America, solely to third parties to whom Detto licenses Qwik-Fix Pro (\"Third Parties\"), and as governed by the terms set forth in Exhibit A (PivX/Detto Reseller Agreement Addendum).",
+    "gold_clauses": [
+      "Subject to the terms and conditions of this Agreement, PivX hereby grants to Detto a non-transferable, exclusive license to distribute PivX's Qwik-Fix Pro and any documentation supporting Qwik-Fix Pro provided from time to time by PivX (the \"Documentation\") within North America, solely to third parties to whom Detto licenses Qwik-Fix Pro (\"Third Parties\"), and as governed by the terms set forth in Exhibit A (PivX/Detto Reseller Agreement Addendum)."
+    ],
+    "category": "exclusivity"
+  },
+  {
     "id": "cuad-015",
-    "contract_id": "BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT",
+    "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
     "split": "dev",
     "question": "Who are the parties to this agreement?",
     "is_answerable": true,
-    "expected_answer": "BLI",
+    "expected_answer": "ZYNGA GAME IRELAND LIMITED",
     "gold_clauses": [
-      "BLI",
-      "Ginkgo and BLI may each be referred to herein as a \"Party\" or, collectively, as the \"Parties.\"",
-      "Ginkgo",
-      "Ginkgo Bioworks, Inc.",
-      "Berkeley Lights, Inc."
+      "ZYNGA GAME IRELAND LIMITED",
+      "WPT",
+      "WPT Enterprises, Inc.",
+      "Zynga US",
+      "(\"Zynga Ireland,\" and together with Zynga US and their respective Affiliates, \"Zynga\").",
+      "ZYNGA INC."
     ],
     "category": "parties"
   },
   {
     "id": "cuad-016",
-    "contract_id": "BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT",
+    "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
     "split": "dev",
     "question": "When does the agreement take effect?",
     "is_answerable": true,
-    "expected_answer": "September 13th, 2019",
+    "expected_answer": "February 1, 2018",
     "gold_clauses": [
-      "September 13th, 2019"
+      "February 1, 2018"
     ],
     "category": "effective_date"
   },
   {
     "id": "cuad-017",
-    "contract_id": "BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT",
+    "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
     "split": "dev",
     "question": "When does the agreement expire?",
     "is_answerable": true,
-    "expected_answer": "at the expiration of the Intended End of Term, Ginkgo has paid the Minimum Cumulative Purchase Commitment, but will not have paid to BLI the Full Purchase Target, then the Term of this Agreement shall automatically extend for an additional [***] ([***]) year period from the date of the expiration of the then-Intended End of Term so that, among other things, BLI may potentially receive the benefit of the Full Purchase Target and Ginkgo may receive the continuing benefit of royalty-free licenses.",
+    "expected_answer": "This Agreement will be in effect for three (3) years from the Effective Date (\"Initial Term\") unless terminated earlier in accordance with this Agreement.",
     "gold_clauses": [
-      "at the expiration of the Intended End of Term, Ginkgo has paid the Minimum Cumulative Purchase Commitment, but will not have paid to BLI the Full Purchase Target, then the Term of this Agreement shall automatically extend for an additional [***] ([***]) year period from the date of the expiration of the then-Intended End of Term so that, among other things, BLI may potentially receive the benefit of the Full Purchase Target and Ginkgo may receive the continuing benefit of royalty-free licenses.",
-      "This Agreement shall commence on the Effective Date and, unless sooner terminated in accordance with its terms, including by Ginkgo pursuant to Section 7.3 (Buy-Down Election) or extended by the mutual written agreement of the Parties, shall continue until the Intended End of Term (such time period, as may be extended pursuant to this Section 13.3.1 (Term - General), the \"Term\"); provided that, if,",
-      "\"Intended End of Term\" means the later of (a) the seventh (7th) anniversary of the Effective Date and (b) the date determined to be the \"Intended End of Term\" under Section 7.2.2(d) (Effects of Tolling)."
+      "This Agreement will be in effect for three (3) years from the Effective Date (\"Initial Term\") unless terminated earlier in accordance with this Agreement."
     ],
     "category": "expiration_date"
   },
   {
     "id": "cuad-018",
-    "contract_id": "BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT",
+    "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
     "split": "dev",
     "question": "Does the agreement renew automatically, and on what terms?",
     "is_answerable": true,
-    "expected_answer": "at the expiration of the Intended End of Term, Ginkgo has paid the Minimum Cumulative Purchase Commitment, but will not have paid to BLI the Full Purchase Target, then the Term of this Agreement shall automatically extend for an additional [***] ([***]) year period from the date of the expiration of the then-Intended End of Term so that, among other things, BLI may potentially receive the benefit of the Full Purchase Target and Ginkgo may receive the continuing benefit of royalty-free licenses.",
+    "expected_answer": "This Agreement shall automatically extend for an additional two (2) years on the same terms herein (\"Renewal Term\") provided WPT receives payments greater than twelve million U.S. dollars ($12,000,000) within the Initial Term.",
     "gold_clauses": [
-      "at the expiration of the Intended End of Term, Ginkgo has paid the Minimum Cumulative Purchase Commitment, but will not have paid to BLI the Full Purchase Target, then the Term of this Agreement shall automatically extend for an additional [***] ([***]) year period from the date of the expiration of the then-Intended End of Term so that, among other things, BLI may potentially receive the benefit of the Full Purchase Target and Ginkgo may receive the continuing benefit of royalty-free licenses.",
-      "This Agreement shall commence on the Effective Date and, unless sooner terminated in accordance with its terms, including by Ginkgo pursuant to Section 7.3 (Buy-Down Election) or extended by the mutual written agreement of the Parties, shall continue until the Intended End of Term (such time period, as may be extended pursuant to this Section 13.3.1 (Term - General), the \"Term\"); provided that, if,"
+      "This Agreement shall automatically extend for an additional two (2) years on the same terms herein (\"Renewal Term\") provided WPT receives payments greater than twelve million U.S. dollars ($12,000,000) within the Initial Term."
     ],
     "category": "auto_renewal"
   },
   {
     "id": "cuad-019",
-    "contract_id": "BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT",
+    "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
     "split": "dev",
     "question": "Which law governs the agreement?",
     "is_answerable": true,
-    "expected_answer": "This Agreement will be construed and interpreted in accordance with the laws of the State of Delaware, without regard to any choice of law provision.",
+    "expected_answer": "This Agreement will for all purposes be governed by and interpreted in accordance with the laws of the State of California without giving effect to any conflict of laws principles that require the application of the laws of a different state.",
     "gold_clauses": [
-      "This Agreement will be construed and interpreted in accordance with the laws of the State of Delaware, without regard to any choice of law provision."
+      "This Agreement will for all purposes be governed by and interpreted in accordance with the laws of the State of California without giving effect to any conflict of laws principles that require the application of the laws of a different state."
     ],
     "category": "governing_law"
   },
   {
     "id": "cuad-020",
-    "contract_id": "BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT",
+    "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
     "split": "dev",
-    "question": "Who are the parties to this agreement?",
+    "question": "Is there an exclusivity obligation in this agreement?",
     "is_answerable": false,
     "expected_answer": null,
     "gold_clauses": [],
-    "category": "parties"
+    "category": "exclusivity"
   },
   {
     "id": "cuad-021",
-    "contract_id": "BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT",
+    "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
     "split": "dev",
-    "question": "Who are the parties to this agreement?",
+    "question": "How can a party terminate the agreement for convenience?",
     "is_answerable": false,
     "expected_answer": null,
     "gold_clauses": [],
-    "category": "parties"
+    "category": "termination"
   },
   {
     "id": "cuad-022",
-    "contract_id": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT",
+    "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement",
     "split": "dev",
     "question": "Who are the parties to this agreement?",
     "is_answerable": true,
-    "expected_answer": "2205925 Ontario Limited",
+    "expected_answer": "Allied Esports International, Inc.",
     "gold_clauses": [
-      "2205925 Ontario Limited",
-      "Diversinet Corp.",
-      "Reseller",
-      "Diversinet"
+      "Allied Esports International, Inc.",
+      "Newegg Inc.",
+      "Newegg and Allied are hereinafter referred to jointly as the \"Parties\" and each as a \"Party.\"",
+      "Newegg",
+      "Allied"
     ],
     "category": "parties"
   },
   {
     "id": "cuad-023",
-    "contract_id": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT",
+    "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement",
     "split": "dev",
     "question": "When does the agreement take effect?",
     "is_answerable": true,
-    "expected_answer": "January 11, 2011",
+    "expected_answer": "February 1, 2019",
     "gold_clauses": [
-      "January 11, 2011"
+      "February 1, 2019"
     ],
     "category": "effective_date"
   },
   {
     "id": "cuad-024",
-    "contract_id": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT",
+    "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement",
     "split": "dev",
     "question": "When does the agreement expire?",
     "is_answerable": true,
-    "expected_answer": "The term of this Agreement shall begin on the Effective Date and continue in effect for a period of five (5) years (the \"Initial Term\"), unless sooner  terminated in accordance with the provisions set out herein.",
+    "expected_answer": "This Agreement shall be valid for five (5) years from February 1, 2019 through January 31, 2024 unless this Agreement is terminated earlier pursuant to Section 14 (the \"Term\").",
     "gold_clauses": [
-      "The term of this Agreement shall begin on the Effective Date and continue in effect for a period of five (5) years (the \"Initial Term\"), unless sooner  terminated in accordance with the provisions set out herein."
+      "This Agreement shall be valid for five (5) years from February 1, 2019 through January 31, 2024 unless this Agreement is terminated earlier pursuant to Section 14 (the \"Term\")."
     ],
     "category": "expiration_date"
   },
   {
     "id": "cuad-025",
-    "contract_id": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT",
+    "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement",
     "split": "dev",
     "question": "Does the agreement renew automatically, and on what terms?",
-    "is_answerable": true,
-    "expected_answer": "Upon expiration of the Initial Term, this Agreement shall automatically renew for  consecutive one (1) year periods, unless terminated by Reseller within sixty (60) days prior to the expiration of the Initial Term or any renewal term,  as the case may be (the Initial Term and each renewal term, collectively, the \"Term\").",
-    "gold_clauses": [
-      "Upon expiration of the Initial Term, this Agreement shall automatically renew for  consecutive one (1) year periods, unless terminated by Reseller within sixty (60) days prior to the expiration of the Initial Term or any renewal term,  as the case may be (the Initial Term and each renewal term, collectively, the \"Term\")."
-    ],
+    "is_answerable": false,
+    "expected_answer": null,
+    "gold_clauses": [],
     "category": "auto_renewal"
   },
   {
     "id": "cuad-026",
-    "contract_id": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT",
+    "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement",
     "split": "dev",
     "question": "Which law governs the agreement?",
     "is_answerable": true,
-    "expected_answer": "This Agreement shall be governed by the laws of the province of Ontario, Canada, without regard to its conflict of laws principles.",
+    "expected_answer": "Without reference to choice or conflict of law principles, this Agreement shall be governed by and construed in accordance with the laws of the State of California, USA.",
     "gold_clauses": [
-      "This Agreement shall be governed by the laws of the province of Ontario, Canada, without regard to its conflict of laws principles."
+      "Without reference to choice or conflict of law principles, this Agreement shall be governed by and construed in accordance with the laws of the State of California, USA."
     ],
     "category": "governing_law"
   },
   {
     "id": "cuad-027",
-    "contract_id": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT",
+    "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement",
     "split": "dev",
     "question": "Is there a non-compete obligation in this agreement?",
     "is_answerable": false,
@@ -331,139 +325,148 @@
   },
   {
     "id": "cuad-028",
-    "contract_id": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT",
+    "contract_id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement",
     "split": "dev",
-    "question": "Who are the parties to this agreement?",
-    "is_answerable": false,
-    "expected_answer": null,
-    "gold_clauses": [],
-    "category": "parties"
+    "question": "Is there an exclusivity obligation in this agreement?",
+    "is_answerable": true,
+    "expected_answer": "Allied shall not endorse, or permit the marketing of any other company whose principal business is as an e-commerce provider at or in connection with the Arena.",
+    "gold_clauses": [
+      "Allied shall not endorse, or permit the marketing of any other company whose principal business is as an e-commerce provider at or in connection with the Arena.",
+      "In all of Allied's actions and publications (in all media and formats) in connection with the marketing and conducting of the Events, where possible and appropriate, Allied shall where reasonably practicable communicate that Newegg is the exclusive sponsor of the Arena for the technology e-commerce and online retailer categories.",
+      "Without limitation of the preceding sentence or any other provision of this Agreement, Allied shall identify and name Newegg as a Founding Partner, and as the exclusive Technology E-Commerce (or E-tail) Partner, of the Arena and in all of Allied's marketing materials in connection with the Arena where reasonably practicable."
+    ],
+    "category": "exclusivity"
   },
   {
     "id": "cuad-029",
-    "contract_id": "DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+    "contract_id": "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",
     "split": "test",
     "question": "Who are the parties to this agreement?",
     "is_answerable": true,
-    "expected_answer": "System Associates, Inc.",
+    "expected_answer": "Array BioPharma Inc.",
     "gold_clauses": [
-      "System Associates, Inc.",
-      "Rubicon",
-      "Rubicon Software Group plc",
-      "ISA"
+      "Array BioPharma Inc.",
+      "\"Party\" means Array or Ono, individually; and \"Parties\" means Array and Ono, collectively.",
+      "Array",
+      "Ono",
+      "Ono Pharmaceutical Co., Ltd."
     ],
     "category": "parties"
   },
   {
     "id": "cuad-030",
-    "contract_id": "DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+    "contract_id": "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",
     "split": "test",
     "question": "When does the agreement take effect?",
     "is_answerable": true,
-    "expected_answer": "15 April, 2009",
+    "expected_answer": "May 31, 2017",
     "gold_clauses": [
-      "15 April, 2009"
+      "May 31, 2017"
     ],
     "category": "effective_date"
   },
   {
     "id": "cuad-031",
-    "contract_id": "DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+    "contract_id": "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",
     "split": "test",
     "question": "When does the agreement expire?",
     "is_answerable": true,
-    "expected_answer": "Unless terminated sooner, the term of this Agreement shall begin on the Effective Date and continue for three (3) years  thereafter (the \"Initial Term\") and shall automatically renew for additional one (1) year terms on the terms and conditions set forth herein (each a  \"Renewal Term\" and collectively, the \"Term\") unless either party gives the other Party Notice of its intention to terminate this Agreement ninety  (90) days before the end of the Initial Term or Renewal Term, if any.",
+    "expected_answer": "This Agreement shall commence on the Effective Date and, unless terminated earlier pursuant to this Article 13, shall continue in full force and effect, on a Product-by-Product and country-by-country basis until the Secondary Royalty Term with respect to such Product expires, at which time this Agreement shall expire in its entirety with respect to such Product in such country.",
     "gold_clauses": [
-      "Unless terminated sooner, the term of this Agreement shall begin on the Effective Date and continue for three (3) years  thereafter (the \"Initial Term\") and shall automatically renew for additional one (1) year terms on the terms and conditions set forth herein (each a  \"Renewal Term\" and collectively, the \"Term\") unless either party gives the other Party Notice of its intention to terminate this Agreement ninety  (90) days before the end of the Initial Term or Renewal Term, if any."
+      "This Agreement shall commence on the Effective Date and, unless terminated earlier pursuant to this Article 13, shall continue in full force and effect, on a Product-by-Product and country-by-country basis until the Secondary Royalty Term with respect to such Product expires, at which time this Agreement shall expire in its entirety with respect to such Product in such country."
     ],
     "category": "expiration_date"
   },
   {
     "id": "cuad-032",
-    "contract_id": "DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+    "contract_id": "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",
     "split": "test",
     "question": "Does the agreement renew automatically, and on what terms?",
-    "is_answerable": true,
-    "expected_answer": "Unless terminated sooner, the term of this Agreement shall begin on the Effective Date and continue for three (3) years  thereafter (the \"Initial Term\") and shall automatically renew for additional one (1) year terms on the terms and conditions set forth herein (each a  \"Renewal Term\" and collectively, the \"Term\") unless either party gives the other Party Notice of its intention to terminate this Agreement ninety  (90) days before the end of the Initial Term or Renewal Term, if any.",
-    "gold_clauses": [
-      "Unless terminated sooner, the term of this Agreement shall begin on the Effective Date and continue for three (3) years  thereafter (the \"Initial Term\") and shall automatically renew for additional one (1) year terms on the terms and conditions set forth herein (each a  \"Renewal Term\" and collectively, the \"Term\") unless either party gives the other Party Notice of its intention to terminate this Agreement ninety  (90) days before the end of the Initial Term or Renewal Term, if any."
-    ],
+    "is_answerable": false,
+    "expected_answer": null,
+    "gold_clauses": [],
     "category": "auto_renewal"
   },
   {
     "id": "cuad-033",
-    "contract_id": "DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+    "contract_id": "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",
     "split": "test",
     "question": "Which law governs the agreement?",
     "is_answerable": true,
-    "expected_answer": "This Agreement shall be governed by and interpreted under the laws of the State of Florida, USA,.",
+    "expected_answer": "This Agreement and all questions regarding its validity or interpretation, or the breach or performance of this Agreement, shall be governed by, and construed and enforced in accordance with, the laws of the State of New York, United States, without reference to conflict of law principles.",
     "gold_clauses": [
-      "This Agreement shall be governed by and interpreted under the laws of the State of Florida, USA,."
+      "This Agreement and all questions regarding its validity or interpretation, or the breach or performance of this Agreement, shall be governed by, and construed and enforced in accordance with, the laws of the State of New York, United States, without reference to conflict of law principles."
     ],
     "category": "governing_law"
   },
   {
     "id": "cuad-034",
-    "contract_id": "DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+    "contract_id": "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",
     "split": "test",
-    "question": "How can a party terminate the agreement for convenience?",
-    "is_answerable": false,
-    "expected_answer": null,
-    "gold_clauses": [],
-    "category": "termination"
+    "question": "Is there a non-compete obligation in this agreement?",
+    "is_answerable": true,
+    "expected_answer": "Array shall not conduct Clinical Studies for a Product in the Ono Territory with respect to an Indication for which such Product has received Marketing Approval in the Ono Territory if Ono reasonably believes that the conduct of such Clinical Studies is likely to materially adversely affect the commercial value of such Product.",
+    "gold_clauses": [
+      "Array shall not conduct Clinical Studies for a Product in the Ono Territory with respect to an Indication for which such Product has received Marketing Approval in the Ono Territory if Ono reasonably believes that the conduct of such Clinical Studies is likely to materially adversely affect the commercial value of such Product.",
+      "In addition, in the event that Array terminates this Agreement for Ono's breach pursuant to Section 13.3 during the [ * ], or Ono exercises its right to terminate this Agreement \"at will\" pursuant to Section 13.2 during the Initial Royalty Term, then neither Ono nor its Affiliates shall Commercialize a Competing Product or grant the right to a licensee or distributor to Commercialize a Competing Product in the Ono Territory prior to the [ * ] anniversary of the date such termination takes effect. If during the [ * ], Array Commercializes a Competing Product in the Ono Territory, the royalty payment period shall terminate and Ono may continue to Commercialize the Product.",
+      "Neither Party shall conduct Clinical Studies in the other Party's Territory without the prior written approval of the other Party, except that Array shall be entitled to conduct Declined Clinical Studies utilizing sites within the Ono Territory without obtaining Ono's consent (but prior notification is required), subject to the following:",
+      "If Ono Commercializes a Competing Product in the Ono Territory during [ * ], Array may immediately terminate this Agreement."
+    ],
+    "category": "non_compete"
   },
   {
     "id": "cuad-035",
-    "contract_id": "DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+    "contract_id": "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT",
     "split": "test",
-    "question": "Who are the parties to this agreement?",
+    "question": "What are the exceptions to the liability cap?",
     "is_answerable": false,
     "expected_answer": null,
     "gold_clauses": [],
-    "category": "parties"
+    "category": "liability_exceptions"
   },
   {
     "id": "cuad-036",
-    "contract_id": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+    "contract_id": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement",
     "split": "test",
     "question": "Who are the parties to this agreement?",
     "is_answerable": true,
-    "expected_answer": "Digital Cinema Destinations Corp.",
+    "expected_answer": "Audible Inc.",
     "gold_clauses": [
-      "Digital Cinema Destinations Corp.",
-      "NCM",
-      "\"Network Affiliate\" and with  NCM, each a \"Party\" and collectively, the \"Parties\"",
-      "National CineMedia, LLC"
+      "Audible Inc.",
+      "Amazon.com Commerce Services, Inc.",
+      "ACSI",
+      "Company",
+      "ACSI and Company are sometimes referred to collectively herein as the \"Parties\" and individually as a \"Party.\""
     ],
     "category": "parties"
   },
   {
     "id": "cuad-037",
-    "contract_id": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+    "contract_id": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement",
     "split": "test",
     "question": "When does the agreement take effect?",
     "is_answerable": true,
-    "expected_answer": "The Parties contemplate that the Effective Date will be on or about __________________________.",
+    "expected_answer": "January 30, 2000",
     "gold_clauses": [
-      "The Parties contemplate that the Effective Date will be on or about __________________________."
+      "January 30, 2000"
     ],
     "category": "effective_date"
   },
   {
     "id": "cuad-038",
-    "contract_id": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+    "contract_id": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement",
     "split": "test",
     "question": "When does the agreement expire?",
     "is_answerable": true,
-    "expected_answer": "Unless earlier terminated as provided below, the term of this Agreement shall begin on the Effective Date and shall  continue for a period of five (5) years from the Effective Date (the \"Initial Term\") after which this Agreement may be extended on mutual agreement  of the parties (a \"Renewal Term,\" and together with the Initial Term, the \"Term\").",
+    "expected_answer": "The term of this Agreement will commence on the Effective Date, and unless earlier terminated as provided elsewhere in this Agreement, will end automatically upon the end of Year 3.",
     "gold_clauses": [
-      "Unless earlier terminated as provided below, the term of this Agreement shall begin on the Effective Date and shall  continue for a period of five (5) years from the Effective Date (the \"Initial Term\") after which this Agreement may be extended on mutual agreement  of the parties (a \"Renewal Term,\" and together with the Initial Term, the \"Term\")."
+      "The term of this Agreement will commence on the Effective Date, and unless earlier terminated as provided elsewhere in this Agreement, will end automatically upon the end of Year 3."
     ],
     "category": "expiration_date"
   },
   {
     "id": "cuad-039",
-    "contract_id": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+    "contract_id": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement",
     "split": "test",
     "question": "Does the agreement renew automatically, and on what terms?",
     "is_answerable": false,
@@ -473,31 +476,31 @@
   },
   {
     "id": "cuad-040",
-    "contract_id": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+    "contract_id": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement",
     "split": "test",
     "question": "Which law governs the agreement?",
     "is_answerable": true,
-    "expected_answer": "This Agreement shall be binding on the Parties as of the date hereof and is to be construed in accordance  with and governed by the internal laws of the State of Delaware without giving effect to any choice of law rule that would cause the application of  the laws of any jurisdiction other than the internal laws of the State of Delaware to the rights and duties of the Parties.",
+    "expected_answer": "This Agreement will be interpreted, construed and enforced in accordance with the Laws of the State of Washington, without reference to its choice of Laws rules.",
     "gold_clauses": [
-      "This Agreement shall be binding on the Parties as of the date hereof and is to be construed in accordance  with and governed by the internal laws of the State of Delaware without giving effect to any choice of law rule that would cause the application of  the laws of any jurisdiction other than the internal laws of the State of Delaware to the rights and duties of the Parties."
+      "This Agreement will be interpreted, construed and enforced in accordance with the Laws of the State of Washington, without reference to its choice of Laws rules."
     ],
     "category": "governing_law"
   },
   {
     "id": "cuad-041",
-    "contract_id": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+    "contract_id": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement",
     "split": "test",
     "question": "Is there a non-compete obligation in this agreement?",
     "is_answerable": true,
-    "expected_answer": "During the Term, except as otherwise provided in this Agreement, Network Affiliate and its affiliates agree not to engage or  participate in any business, hold equity interests, directly or indirectly, in another entity, whether currently existing or hereafter created, or  participate in any other joint venture that competes or would compete with any business that NCM is authorized to conduct in the Territory  pursuant to this Agreement, whether or not NCM is actually conducting such business in a particular portion of the Territory.",
+    "expected_answer": "\"ACSI Competitor\" means, collectively, such persons and entities as the Parties may agree upon from time to time.  ACSI may update any agreed-upon list of ACSI Competitors no more frequently than once per quarter by written notice, provided that: (a) the number of entities specified on such list shall at no time [***]; (b) any entities added to such list must be [***]; and (c) no addition of any ACSI Competitor to such list shall require Company to breach any contractual or legal obligation to such ACSI Competitor by which Company is bound as of the date of such addition.",
     "gold_clauses": [
-      "During the Term, except as otherwise provided in this Agreement, Network Affiliate and its affiliates agree not to engage or  participate in any business, hold equity interests, directly or indirectly, in another entity, whether currently existing or hereafter created, or  participate in any other joint venture that competes or would compete with any business that NCM is authorized to conduct in the Territory  pursuant to this Agreement, whether or not NCM is actually conducting such business in a particular portion of the Territory."
+      "\"ACSI Competitor\" means, collectively, such persons and entities as the Parties may agree upon from time to time.  ACSI may update any agreed-upon list of ACSI Competitors no more frequently than once per quarter by written notice, provided that: (a) the number of entities specified on such list shall at no time [***]; (b) any entities added to such list must be [***]; and (c) no addition of any ACSI Competitor to such list shall require Company to breach any contractual or legal obligation to such ACSI Competitor by which Company is bound as of the date of such addition."
     ],
     "category": "non_compete"
   },
   {
     "id": "cuad-042",
-    "contract_id": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement",
+    "contract_id": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement",
     "split": "test",
     "question": "How can a party terminate the agreement for convenience?",
     "is_answerable": false,
@@ -507,171 +510,173 @@
   },
   {
     "id": "cuad-043",
-    "contract_id": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+    "contract_id": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement",
     "split": "test",
     "question": "Who are the parties to this agreement?",
     "is_answerable": true,
-    "expected_answer": "Valeant",
+    "expected_answer": "Bellicum Pharmaceuticals, Inc.",
     "gold_clauses": [
-      "Valeant",
-      "Dova Pharmaceuticals, Inc.",
-      "Dova",
-      "Dova and Valeant are each referred to individually as a \"Party\" and together as the \"Parties\".",
-      "Valeant Pharmaceuticals North America LLC"
+      "Bellicum Pharmaceuticals, Inc.",
+      "Bellicum",
+      "Miltenyi and Bellicum are sometimes referred to herein individually as a \"Party\" and collectively as the \"Parties.\"",
+      "Miltenyi",
+      "Miltenyi Biotec GmbH"
     ],
     "category": "parties"
   },
   {
     "id": "cuad-044",
-    "contract_id": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+    "contract_id": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement",
     "split": "test",
     "question": "When does the agreement take effect?",
     "is_answerable": true,
-    "expected_answer": "\"Effective Date\" shall have the meaning set forth in the preamble to this Agreement.",
+    "expected_answer": "March 27, 2019",
     "gold_clauses": [
-      "\"Effective Date\" shall have the meaning set forth in the preamble to this Agreement.",
-      "September 26, 2018"
+      "March 27, 2019"
     ],
     "category": "effective_date"
   },
   {
     "id": "cuad-045",
-    "contract_id": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+    "contract_id": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement",
     "split": "test",
     "question": "When does the agreement expire?",
     "is_answerable": true,
-    "expected_answer": "This Agreement shall become effective as of the Effective Date and, unless earlier terminated as provided in this ARTICLE 12, shall extend until the four (4) year anniversary of the Effective Date (the \"Term\").",
+    "expected_answer": "The Agreement shall have an initial term of ten (10) years commencing from the Effective Date and ending on the tenth (10th) anniversary thereof (the \"Initial Term\"), unless earlier terminated by either Party in accordance with the provisions of Section 15.2 or Section 15.3.",
     "gold_clauses": [
-      "This Agreement shall become effective as of the Effective Date and, unless earlier terminated as provided in this ARTICLE 12, shall extend until the four (4) year anniversary of the Effective Date (the \"Term\")."
+      "The Agreement shall have an initial term of ten (10) years commencing from the Effective Date and ending on the tenth (10th) anniversary thereof (the \"Initial Term\"), unless earlier terminated by either Party in accordance with the provisions of Section 15.2 or Section 15.3."
     ],
     "category": "expiration_date"
   },
   {
     "id": "cuad-046",
-    "contract_id": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+    "contract_id": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement",
     "split": "test",
     "question": "Does the agreement renew automatically, and on what terms?",
-    "is_answerable": false,
-    "expected_answer": null,
-    "gold_clauses": [],
+    "is_answerable": true,
+    "expected_answer": "collectively with the Initial Term, the \"Term\").",
+    "gold_clauses": [
+      "collectively with the Initial Term, the \"Term\").",
+      "Thereafter, Bellicum shall have consecutive separate options to extend the Term for successive renewal terms of five (5) years each (each, a \"Renewal Term\", and"
+    ],
     "category": "auto_renewal"
   },
   {
     "id": "cuad-047",
-    "contract_id": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+    "contract_id": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement",
     "split": "test",
     "question": "Which law governs the agreement?",
     "is_answerable": true,
-    "expected_answer": "This Agreement and any and all matters arising directly or indirectly herefrom shall be governed by and construed and enforced in accordance with the internal laws of the [***] applicable to agreements made and to be performed entirely in such state, including its statutes of limitation but without giving effect to the conflict of law principles thereof.",
+    "expected_answer": "This Agreement shall be governed in all respects by, and construed and enforced in accordance with, the laws of the State of New York, USA, without regard to the conflict of law provisions thereof or the United Nations Convention on Contracts for the International Sale of Goods; provided, however, that any dispute relating to the scope, validity, enforceability or infringement of any Intellectual Property Right will be governed by, and construed and enforced in accordance with, the substantive laws of the jurisdiction in which such Intellectual Property Right applies.",
     "gold_clauses": [
-      "This Agreement and any and all matters arising directly or indirectly herefrom shall be governed by and construed and enforced in accordance with the internal laws of the [***] applicable to agreements made and to be performed entirely in such state, including its statutes of limitation but without giving effect to the conflict of law principles thereof."
+      "This Agreement shall be governed in all respects by, and construed and enforced in accordance with, the laws of the State of New York, USA, without regard to the conflict of law provisions thereof or the United Nations Convention on Contracts for the International Sale of Goods; provided, however, that any dispute relating to the scope, validity, enforceability or infringement of any Intellectual Property Right will be governed by, and construed and enforced in accordance with, the substantive laws of the jurisdiction in which such Intellectual Property Right applies."
     ],
     "category": "governing_law"
   },
   {
     "id": "cuad-048",
-    "contract_id": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+    "contract_id": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement",
     "split": "test",
     "question": "Is there a non-compete obligation in this agreement?",
-    "is_answerable": true,
-    "expected_answer": "[***], neither Valeant nor its Affiliates shall, directly or indirectly, [***] in the Territory other than the Product; provided that if the Agreement is terminated by Dova pursuant to [***], then any Tail Period shall be immediately terminated if either Valeant or any of its Affiliates, directly or indirectly, [***] in the Territory other than the Product during such Tail Period.",
-    "gold_clauses": [
-      "[***], neither Valeant nor its Affiliates shall, directly or indirectly, [***] in the Territory other than the Product; provided that if the Agreement is terminated by Dova pursuant to [***], then any Tail Period shall be immediately terminated if either Valeant or any of its Affiliates, directly or indirectly, [***] in the Territory other than the Product during such Tail Period."
-    ],
+    "is_answerable": false,
+    "expected_answer": null,
+    "gold_clauses": [],
     "category": "non_compete"
   },
   {
     "id": "cuad-049",
-    "contract_id": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement",
+    "contract_id": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement",
     "split": "test",
-    "question": "Who are the parties to this agreement?",
+    "question": "Is there an exclusivity obligation in this agreement?",
     "is_answerable": false,
     "expected_answer": null,
     "gold_clauses": [],
-    "category": "parties"
+    "category": "exclusivity"
   },
   {
     "id": "cuad-050",
-    "contract_id": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement",
+    "contract_id": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
     "split": "test",
     "question": "Who are the parties to this agreement?",
     "is_answerable": true,
-    "expected_answer": "WOMEN.COM NETWORKS, INC.",
+    "expected_answer": "SOFTWARE.NET CORPORATION",
     "gold_clauses": [
-      "WOMEN.COM NETWORKS, INC.",
-      "Women.com",
-      "EDIETS.COM, INC.",
-      "eDiets"
+      "SOFTWARE.NET CORPORATION",
+      "NETWORKS ASSOCIATES, INC.",
+      "Co-Host",
+      "NAI",
+      "a.k.a. Beyond.com",
+      "doing business as Network Associates, Inc.,",
+      "Network Associates, Inc."
     ],
     "category": "parties"
   },
   {
     "id": "cuad-051",
-    "contract_id": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement",
+    "contract_id": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
     "split": "test",
     "question": "When does the agreement take effect?",
     "is_answerable": true,
-    "expected_answer": "May 22, 2000",
+    "expected_answer": "The Effective Date of this Agreement (herein called the \"Effective Date\") is September 21, 1998.",
     "gold_clauses": [
-      "May 22, 2000"
+      "The Effective Date of this Agreement (herein called the \"Effective Date\") is September 21, 1998."
     ],
     "category": "effective_date"
   },
   {
     "id": "cuad-052",
-    "contract_id": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement",
+    "contract_id": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
     "split": "test",
     "question": "When does the agreement expire?",
     "is_answerable": true,
-    "expected_answer": "This Agreement will become effective as of the Effective Date and, unless sooner terminated pursuant to Sections 3.1",
+    "expected_answer": "This Agreement will commence on the Effective Date, and will           terminate on the third anniversary of the Effective Date (the \"Term\"),           unless earlier terminated as provided in this Agreemen",
     "gold_clauses": [
-      "This Agreement will become effective as of the Effective Date and, unless sooner terminated pursuant to Sections 3.1",
-      ", shall remain effective for two (2) years from and after the Effective Date (the \"Initial Term\")."
+      "This Agreement will commence on the Effective Date, and will           terminate on the third anniversary of the Effective Date (the \"Term\"),           unless earlier terminated as provided in this Agreemen"
     ],
     "category": "expiration_date"
   },
   {
     "id": "cuad-053",
-    "contract_id": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement",
+    "contract_id": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
     "split": "test",
     "question": "Does the agreement renew automatically, and on what terms?",
-    "is_answerable": true,
-    "expected_answer": "This agreement shall automatically renew for additional successive terms of twelve (12) months each at the end of the Initial Term (\"Renewal Terms\"), unless either party notifies the other in writing at least sixty (60) days prior to the end of the Initial Term.",
-    "gold_clauses": [
-      "This agreement shall automatically renew for additional successive terms of twelve (12) months each at the end of the Initial Term (\"Renewal Terms\"), unless either party notifies the other in writing at least sixty (60) days prior to the end of the Initial Term."
-    ],
+    "is_answerable": false,
+    "expected_answer": null,
+    "gold_clauses": [],
     "category": "auto_renewal"
   },
   {
     "id": "cuad-054",
-    "contract_id": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement",
+    "contract_id": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
     "split": "test",
     "question": "Which law governs the agreement?",
     "is_answerable": true,
-    "expected_answer": "This Agreement shall be interpreted and enforced in accordance with the laws of the State of California as applied to agreements made, entered into and performed entirely in California by California residents, notwithstanding the actual residence of the parties, without giving effect to any choice of laws of California that would require the application of the laws of a state other than California.",
+    "expected_answer": "This Agreement will be governed and interpreted according to the laws           of the State of California, without reference to principles of           conflicts of laws.",
     "gold_clauses": [
-      "This Agreement shall be interpreted and enforced in accordance with the laws of the State of California as applied to agreements made, entered into and performed entirely in California by California residents, notwithstanding the actual residence of the parties, without giving effect to any choice of laws of California that would require the application of the laws of a state other than California."
+      "This Agreement will be governed and interpreted according to the laws           of the State of California, without reference to principles of           conflicts of laws."
     ],
     "category": "governing_law"
   },
   {
     "id": "cuad-055",
-    "contract_id": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement",
+    "contract_id": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
+    "split": "test",
+    "question": "Is there a non-compete obligation in this agreement?",
+    "is_answerable": true,
+    "expected_answer": "The Destination shall not contain any links to           any third party sites for the purchase of Competitor's Goods; provided           that the Destination will link to the Co-Host Site (which will sell           Competitor's Goods).",
+    "gold_clauses": [
+      "The Destination shall not contain any links to           any third party sites for the purchase of Competitor's Goods; provided           that the Destination will link to the Co-Host Site (which will sell           Competitor's Goods)."
+    ],
+    "category": "non_compete"
+  },
+  {
+    "id": "cuad-056",
+    "contract_id": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
     "split": "test",
     "question": "How can a party terminate the agreement for convenience?",
     "is_answerable": false,
     "expected_answer": null,
     "gold_clauses": [],
     "category": "termination"
-  },
-  {
-    "id": "cuad-056",
-    "contract_id": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement",
-    "split": "test",
-    "question": "Who are the parties to this agreement?",
-    "is_answerable": false,
-    "expected_answer": null,
-    "gold_clauses": [],
-    "category": "parties"
   }
 ]
