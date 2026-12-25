@@ -3,21 +3,12 @@
 from __future__ import annotations
 
 import time
-from dataclasses import dataclass
 
 import httpx
 
+from contract_engine.generation.base import LLMCompletionResult
+
 GROQ_CHAT_URL = "https://api.groq.com/openai/v1/chat/completions"
-
-
-@dataclass(frozen=True)
-class LLMCompletionResult:
-    """Raw completion text plus token usage and latency metadata."""
-
-    content: str
-    prompt_tokens: int
-    completion_tokens: int
-    latency_ms: float
 
 
 class GroqAPIError(RuntimeError):
@@ -91,6 +82,7 @@ class GroqClient:
                         prompt_tokens=int(usage.get("prompt_tokens", 0)),
                         completion_tokens=int(usage.get("completion_tokens", 0)),
                         latency_ms=elapsed_ms,
+                        provider=f"groq:{self.model}",
                     )
 
                 last_error = f"HTTP {resp.status_code}: {resp.text[:300]}"

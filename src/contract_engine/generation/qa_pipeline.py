@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import re
 
-from contract_engine.generation.groq_client import GroqClient
+from contract_engine.generation.base import LLMClient
 from contract_engine.generation.grounding import apply_grounding_gate
 from contract_engine.retrieval.base import Retriever
 from contract_engine.schemas import QueryResponse, RetrievedChunk
@@ -51,7 +51,7 @@ def _parse_json_payload(raw: str) -> dict:
 def answer_question(
     question: str,
     retriever: Retriever,
-    llm: GroqClient,
+    llm: LLMClient,
     top_k: int = 5,
 ) -> tuple[QueryResponse, dict[str, int]]:
     """Retrieve top-k chunks and generate a grounded QueryResponse with token stats."""
