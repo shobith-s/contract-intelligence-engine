@@ -6,7 +6,7 @@ import json
 import re
 
 from contract_engine.generation.groq_client import GroqClient
-from contract_engine.retrieval.bm25_retriever import BM25Retriever
+from contract_engine.retrieval.base import Retriever
 from contract_engine.schemas import Citation, QueryResponse, RetrievedChunk
 
 _SYSTEM_PROMPT = """You are a careful contract analysis assistant.
@@ -46,7 +46,7 @@ def _parse_json_payload(raw: str) -> dict:
 
 def answer_question(
     question: str,
-    retriever: BM25Retriever,
+    retriever: Retriever,
     llm: GroqClient,
     top_k: int = 5,
 ) -> tuple[QueryResponse, dict[str, int]]:
