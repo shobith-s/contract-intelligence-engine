@@ -8,6 +8,7 @@ from pathlib import Path
 
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.responses import HTMLResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from contract_engine.config import get_settings
@@ -22,7 +23,8 @@ from contract_engine.ingestion import parse_pdf
 from contract_engine.retrieval import CrossRefRetriever, HybridRetriever, Retriever, chunk_document
 from contract_engine.schemas import QueryResponse
 
-_STATIC_INDEX = Path(__file__).resolve().parent / "static" / "index.html"
+_STATIC_DIR = Path(__file__).resolve().parent / "static"
+_STATIC_INDEX = _STATIC_DIR / "index.html"
 
 
 class UploadResponse(BaseModel):
@@ -73,6 +75,9 @@ def create_app(llm_client: LLMClient | None = None) -> FastAPI:
         version="0.1.0",
         description="Single-contract Q&A with clause citations and strict refusal grounding.",
     )
+    assets_dir = _STATIC_DIR / "assets"
+    if assets_dir.exists():
+        application.mount("/assets", StaticFiles(directory=assets_dir), name="assets")
     store: dict[str, Retriever] = {}
 
     def _get_llm() -> LLMClient:

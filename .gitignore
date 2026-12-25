@@ -18,6 +18,10 @@ build/
 data/raw/
 *.zip
 
+# Frontend build artifacts & Stitch scratch files
+frontend/node_modules/
+.stitch/
+
 # IDE & OS
 .vscode/
 .idea/

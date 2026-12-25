@@ -4,20 +4,17 @@ Living summary of what the **Contract Intelligence Engine** can do today, what h
 
 ---
 
-## Current Stage: Piece 5 Complete (Grounding & Refusal Gate)
+## Current Stage: Piece 6 Complete (v1 Feature-Complete)
 
 ### What the System Can Do Right Now
-- **Configuration & Contracts:** Loads typed settings from `.env` (`config.py`) and enforces strict Pydantic data models (`ParsedPage`, `ParsedDocument`, `TextChunk`, `RetrievedChunk`, `Citation`, `QueryResponse`, `EvalQuestion`).
-- **Evaluation Dataset:** Includes 8 public CUAD v1 commercial contract PDFs and a 56-question benchmark (`eval/datasets/cuad_eval.json`) split into contract-disjoint `dev` (28) and `test` (28) sets, including 16 unanswerable questions.
-- **PDF Ingestion (R1):** Parses text-based PDFs using `pypdf`, preserving 1-indexed page numbers, normalized text, empty-page flags, and candidate section headings.
-- **Hybrid Retrieval & Cross-Reference Expansion (R5):**
-  - Expands plain-English queries with commercial contract terminology (`query_expander.py`).
-  - Fuses BM25 + pure-Python char n-gram TF-IDF cosine similarity via Reciprocal Rank Fusion (RRF) with a Page-1 preamble boost (`hybrid_retriever.py`).
-  - Scans top-k chunks for explicit section/article references and pulls referenced sections into context (`cross_ref.py`).
-- **Grounded Q&A & Refusal Gate (R2, R3, R4):**
-  - Verifies every cited `clause_text` against its retrieved chunk (`grounding.py`).
-  - Enforces `"Not found in the provided contract."` when evidence is missing, unverified, or phrased as absence.
-  - Includes transient transport-error + `429`/`5xx` exponential backoff in `GroqClient`.
+- **PDF Ingestion (R1):** Parses text-based English PDFs using pure-Python `pypdf`, preserving 1-indexed page numbers, normalized text, empty-page flags, and candidate section headings.
+- **Hybrid Retrieval & Cross-Reference Expansion (R5):** Expands plain-English queries with legal terminology, fuses BM25 + char n-gram TF-IDF cosine similarity via RRF with a Page-1 preamble boost, and expands explicit section/article cross-references.
+- **Grounded Q&A & Refusal Gate (R2, R3, R4):** Verifies every cited `clause_text` against its retrieved chunk and enforces `"Not found in the provided contract."` when evidence is missing, unverified, or phrased as absence.
+- **Multi-Provider Failover:** Routes live requests to `GroqClient` (`openai/gpt-oss-20b`) first and fails over to `GeminiClient` (`gemini-3.5-flash-lite`) if Groq exhausts retries.
+- **Web Application & API (R6):**
+  - FastAPI service (`/health`, `/contracts/upload`, `/contracts/{contract_id}/ask`, `/`)
+  - Decoupled React + TypeScript + Vite + Tailwind CSS frontend (`frontend/src/components/...`) designed in Google Stitch (`Option 1: Split Workspace` + `Engine & Session Telemetry` card)
+  - Multi-stage `Dockerfile` building the frontend bundle and serving it via `uvicorn`.
 
 ### Benchmark Results
 | Split | Mode | Recall@5 | False Refusal | Unanswerable Refusal | Citation Presence |
@@ -27,16 +24,9 @@ Living summary of what the **Contract Intelligence Engine** can do today, what h
 | **PRD Target** | | **≥ 85%** | **≤ 10%** | **≥ 80%** | **≥ 90% (hand-checked)** |
 
 ### Verified Checks
+- `npm run build` (`tsc -b && vite build`) — passing (`frontend/` → `src/contract_engine/api/static/`)
 - `ruff check .` — passing
-- `pytest` — 18 tests passing (`tests/test_schemas.py`, `tests/test_pdf_parser.py`, `tests/test_retrieval.py`, `tests/test_qa_pipeline.py`, `tests/test_grounding.py`)
-- `eval/experiments.jsonl` — all runs logged with git SHA, config, and metrics
-
----
-
-## Next Stage: Piece 6 — API, Simple Web UI, Provider Failover, Tests & Docker
-
-### Goal
-Wrap the engine in a FastAPI service + simple web UI (`R6`), add an `LLMClient` protocol with Groq → Gemini (`gemini-3.5-flash-lite`) failover for rate-limit resilience, expand automated tests, and package everything in a `Dockerfile`.
+- `pytest` — 25 tests passing (`tests/test_api.py`, `tests/test_failover.py`, `tests/test_grounding.py`, `tests/test_pdf_parser.py`, `tests/test_qa_pipeline.py`, `tests/test_retrieval.py`, `tests/test_schemas.py`)
 
 ---
 
@@ -46,4 +36,4 @@ Wrap the engine in a FastAPI service + simple web UI (`R6`), add an `LLMClient` 
 - [x] **Piece 3:** Baseline RAG pipeline (chunking, BM25 baseline retriever, Groq client) + baseline eval
 - [x] **Piece 4:** Retrieval & cross-reference experiments (hybrid RRF + R5 cross-ref expansion)
 - [x] **Piece 5:** Grounding & refusal gate (`"not found"` for R4)
-- [ ] **Piece 6:** FastAPI service, simple web UI (R6), provider failover, tests, and Docker
+- [x] **Piece 6:** FastAPI service, Stitch-designed React UI (R6), provider failover, tests, and Docker

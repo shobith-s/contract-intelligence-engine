@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #780026;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #9F1239;
+  --color-light-secondary: #9B4500;
+  --color-light-tertiary: #004231;
+  --color-light-error: #BA1A1A;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-surface: #FFF8F7;
+  --color-light-on-surface: #251819;
+  --color-light-on-surface-variant: #594143;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FFF0F0;
+  --color-light-surface-container: #FFE9EA;
+  --color-light-surface-container-high: #FCE2E3;
+  --color-light-outline: #8C7072;
+  --color-light-outline-variant: #E0BEC1;
+
+  --font-headline: "Libre Baskerville", Georgia, serif;
+  --font-body: "Lato", system-ui, sans-serif;
+  --font-label: "Lato", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, monospace;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  overflow: hidden;
+  white-space: nowrap;
+  vertical-align: middle;
+}
